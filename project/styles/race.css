@@ -1,0 +1,626 @@
+
+/*
+   POLE POSITION 2026
+   THE RACE PAGE STYLES
+   GOTHAM NOIR + GOTHAM GOLD
+*/
+
+
+/* 1. PAGE HERO */
+
+.race-hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 470px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            100deg,
+            rgba(16, 18, 22, 0.94),
+            rgba(36, 40, 48, 0.72)
+        ),
+        url("../images/hero.webp") center 55% / cover no-repeat;
+    color: var(--color-arctic);
+}
+
+.race-hero-content {
+    position: relative;
+    z-index: 2;
+    padding-block: 75px;
+}
+
+.race-hero h1 {
+    max-width: 850px;
+    margin-bottom: 22px;
+    font-size: clamp(3.8rem, 8vw, 7rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+}
+
+.race-hero h1 span {
+    color: var(--color-gold);
+}
+
+.race-hero-content > p:not(.eyebrow) {
+    max-width: 530px;
+    margin-bottom: 28px;
+    color: var(--color-steel);
+    font-size: 1rem;
+}
+
+.race-hero-number {
+    position: absolute;
+    right: 5%;
+    bottom: -90px;
+    color: rgba(242, 201, 76, 0.07);
+    font-family: var(--font-heading);
+    font-size: clamp(18rem, 35vw, 32rem);
+    font-weight: 700;
+    line-height: 1;
+    pointer-events: none;
+}
+
+
+/* 2. RACE STATISTICS */
+
+.race-stats {
+    padding-block: 24px;
+    background-color: var(--color-graphite);
+    color: var(--color-arctic);
+}
+
+.race-stats-layout {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+}
+
+.stat-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    padding: 8px 15px;
+    border-right: 1px solid rgba(174, 180, 188, 0.2);
+}
+
+.stat-item:last-child {
+    border-right: none;
+}
+
+.stat-number {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1;
+}
+
+.stat-label {
+    color: var(--color-steel);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    letter-spacing: 0.12em;
+}
+
+
+/* 3. SHARED RACE SECTION HEADINGS */
+
+.race-section-heading {
+    display: grid;
+    grid-template-columns: 1fr 0.75fr;
+    align-items: center;
+    gap: 45px;
+    margin-bottom: 38px;
+}
+
+.race-section-heading h2 {
+    font-size: clamp(2.6rem, 5vw, 4.5rem);
+}
+
+.race-section-heading h2 span {
+    color: var(--color-antique-gold);
+}
+
+.section-intro {
+    max-width: 470px;
+    margin: 0;
+    color: var(--color-gunmetal);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.8;
+    text-align: left;
+}
+
+
+/* 4. RACE WEEKEND */
+
+.race-weekend {
+    background-color: var(--color-arctic);
+}
+
+.weekend-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.weekend-card {
+    position: relative;
+    min-height: 250px;
+    padding: 27px 25px;
+    overflow: hidden;
+    background-color: var(--color-mist);
+    border-top: 3px solid var(--color-gold);
+}
+
+.weekend-card .card-number {
+    position: absolute;
+    top: 5px;
+    right: 16px;
+    color: rgba(36, 40, 48, 0.07);
+    font-family: var(--font-heading);
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.weekend-card .eyebrow {
+    position: relative;
+    margin-bottom: 13px;
+    font-size: 0.75rem;
+}
+
+.weekend-card h3 {
+    position: relative;
+    margin-bottom: 13px;
+    font-size: 1.8rem;
+    letter-spacing: 0.02em;
+}
+
+.weekend-card > p:last-child {
+    position: relative;
+    max-width: 310px;
+    margin-bottom: 0;
+    color: var(--color-gunmetal);
+    font-size: 0.88rem;
+    line-height: 1.8;
+}
+
+.sprint-note {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 22px;
+    padding: 20px 24px;
+    background-color: var(--color-graphite);
+    color: var(--color-arctic);
+}
+
+.sprint-note .eyebrow {
+    flex-shrink: 0;
+    margin: 0;
+    color: var(--color-gold);
+}
+
+.sprint-note p {
+    margin: 0;
+    color: var(--color-steel);
+    font-size: 0.85rem;
+}
+
+
+/* 5. RACE STRATEGY */
+
+.race-strategy {
+    background-color: var(--color-mist);
+}
+
+.strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.strategy-card {
+    padding: 24px 20px;
+    background-color: var(--color-arctic);
+    border-bottom: 3px solid var(--color-gold);
+}
+
+.strategy-index {
+    display: inline-block;
+    margin-bottom: 25px;
+    color: var(--color-antique-gold);
+    font-family: var(--font-heading);
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.strategy-card h3 {
+    margin-bottom: 12px;
+    font-size: 1.3rem;
+}
+
+.strategy-card p {
+    margin: 0;
+    color: var(--color-gunmetal);
+    font-size: 0.85rem;
+    line-height: 1.8;
+}
+
+
+/* 6. CIRCUIT DIRECTORY */
+
+.circuit-directory {
+    background-color: var(--color-arctic);
+}
+
+.circuit-directory .section-heading {
+    margin-bottom: 24px;
+}
+
+.circuit-directory .section-heading .eyebrow {
+    color: var(--color-antique-gold);
+}
+
+.circuit-directory .section-heading h2 {
+    font-family: var(--font-heading);
+    font-size: clamp(2.3rem, 4.5vw, 4rem);
+    line-height: 1;
+}
+
+.circuit-directory .section-heading h2 span {
+    color: var(--color-antique-gold);
+}
+
+.circuit-directory > .container > .section-intro {
+    max-width: 650px;
+    margin: 0 0 38px;
+    color: var(--color-gunmetal);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 400;
+    line-height: 1.8;
+    text-align: left;
+}
+
+.circuit-controls {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 18px;
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: var(--color-mist);
+}
+
+.search-control,
+.filter-control {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.search-control label,
+.filter-control label {
+    color: var(--color-obsidian);
+    font-family: var(--font-heading);
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+}
+
+.search-control input,
+.filter-control select {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 13px;
+    border: 1px solid var(--color-steel);
+    border-radius: 0;
+    background-color: var(--color-arctic);
+    color: var(--color-text-dark);
+    font-size: 0.88rem;
+}
+
+.search-control input:focus,
+.filter-control select:focus {
+    border-color: var(--color-antique-gold);
+    outline: 2px solid rgba(242, 201, 76, 0.35);
+}
+
+.circuit-results {
+    margin-bottom: 20px;
+    color: var(--color-gunmetal);
+    font-size: 0.82rem;
+    font-weight: 600;
+}
+
+.circuit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.circuit-card {
+    min-width: 0;
+    overflow: hidden;
+    background-color: var(--color-mist);
+    border-bottom: 3px solid var(--color-gold);
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition);
+}
+
+.circuit-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(16, 18, 22, 0.12);
+}
+
+.circuit-map {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 185px;
+    padding: 20px;
+    background-color: var(--color-graphite);
+}
+
+.circuit-map img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.circuit-round {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 9px;
+    background-color: var(--color-gold);
+    color: var(--color-obsidian);
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+}
+
+.circuit-info {
+    padding: 17px 18px 20px;
+}
+
+.circuit-region {
+    margin-bottom: 7px;
+    color: var(--color-antique-gold);
+    font-family: var(--font-heading);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.circuit-info h3 {
+    margin-bottom: 5px;
+    font-size: 1.4rem;
+    line-height: 1.2;
+}
+
+.circuit-name {
+    min-height: 38px;
+    margin-bottom: 14px;
+    color: var(--color-gunmetal);
+    font-size: 0.82rem;
+}
+
+.circuit-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid rgba(65, 71, 80, 0.2);
+}
+
+.circuit-detail {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.circuit-detail span:first-child {
+    color: var(--color-gunmetal);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+}
+
+.circuit-detail span:last-child {
+    color: var(--color-obsidian);
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.no-circuits {
+    padding: 35px 15px;
+    text-align: center;
+    color: var(--color-gunmetal);
+    background-color: var(--color-mist);
+}
+
+.map-fallback {
+    color: var(--color-gold);
+    font-family: var(--font-heading);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+}
+
+
+/* 7. CLOSING SECTION */
+
+.race-closing {
+    position: relative;
+    padding-block: 75px;
+    overflow: hidden;
+    background:
+        linear-gradient(
+            100deg,
+            rgba(16, 18, 22, 0.97),
+            rgba(36, 40, 48, 0.93)
+        );
+    color: var(--color-arctic);
+    text-align: center;
+}
+
+.race-closing .eyebrow {
+    color: var(--color-gold);
+}
+
+.race-closing h2 {
+    margin-bottom: 20px;
+    font-size: clamp(3rem, 7vw, 5.8rem);
+}
+
+.race-closing h2 span {
+    color: var(--color-gold);
+}
+
+.race-closing p:not(.eyebrow) {
+    max-width: 520px;
+    margin: 0 auto 25px;
+    color: var(--color-steel);
+    font-size: 0.95rem;
+}
+
+
+/* 8. RESPONSIVE LAYOUT */
+
+@media (max-width: 900px) {
+    .race-section-heading {
+        grid-template-columns: 1fr 0.8fr;
+        gap: 25px;
+    }
+
+    .weekend-grid {
+        gap: 14px;
+    }
+
+    .weekend-card {
+        padding: 23px 19px;
+    }
+
+    .strategy-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .circuit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 650px) {
+    .race-hero {
+        min-height: 420px;
+    }
+
+    .race-hero-content {
+        padding-block: 65px;
+    }
+
+    .race-hero h1 {
+        font-size: clamp(3.5rem, 12vw, 5rem);
+    }
+
+    .race-hero-number {
+        right: -5%;
+        bottom: -35px;
+        font-size: 16rem;
+    }
+
+    .race-stats-layout {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .stat-number {
+        font-size: 2rem;
+    }
+
+    .stat-label {
+        font-size: 0.62rem;
+    }
+
+    .race-section-heading {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .race-section-heading h2 {
+        font-size: clamp(2.6rem, 10vw, 3.8rem);
+    }
+
+    .weekend-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .weekend-card {
+        min-height: 0;
+    }
+
+    .sprint-note {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .circuit-controls {
+        grid-template-columns: 1fr;
+        padding: 16px;
+    }
+
+    .circuit-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 13px;
+    }
+
+    .circuit-map {
+        height: 145px;
+        padding: 12px;
+    }
+
+    .circuit-info {
+        padding: 14px 12px 16px;
+    }
+
+    .circuit-info h3 {
+        font-size: 1.15rem;
+    }
+
+    .circuit-name {
+        font-size: 0.76rem;
+    }
+
+    .circuit-details {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
+
+    .race-closing {
+        padding-block: 60px;
+    }
+}
+
+@media (max-width: 380px) {
+    .circuit-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .circuit-map {
+        height: 175px;
+    }
+
+    .circuit-details {
+        grid-template-columns: 1fr 1fr;
+    }
+}
