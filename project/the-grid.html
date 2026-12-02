@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet all 11 Formula 1 teams and 22 drivers competing in the 2026 season. Explore team profiles, driver portraits, and racing numbers.">
+    <meta name="author" content="Elena Well Diaz">
+    <meta name="theme-color" content="#101216">
+
+    <title>THE GRID | POLE POSITION 2026</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/grid.css">
+
+    <script src="scripts/main.js" defer></script>
+    <script src="scripts/grid.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="site-nav container" aria-label="Main navigation">
+            <a class="site-logo" href="index.html" aria-label="Pole Position 2026 Home">
+                POLE POSITION<span>.</span>
+                <small>2026 SEASON</small>
+            </a>
+
+            <button class="menu-toggle" type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="the-grid.html" class="active" aria-current="page">The Grid</a></li>
+                <li><a href="the-race.html">The Race</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- PAGE HERO -->
+        <section class="grid-hero">
+            <div class="container grid-hero-content">
+                <p class="eyebrow">2026 / FIA FORMULA ONE WORLD CHAMPIONSHIP</p>
+                <h1>MEET <span>THE GRID.</span></h1>
+                <p>
+                    Eleven teams. Twenty-two drivers.
+                    One grid where every position matters.
+                </p>
+                <a href="#team-directory" class="button button-primary">
+                    EXPLORE THE TEAMS
+                </a>
+            </div>
+            <div class="grid-hero-number" aria-hidden="true">22</div>
+        </section>
+
+        <!-- GRID STATISTICS -->
+        <section class="grid-stats">
+            <div class="container grid-stats-layout">
+                <div class="stat-item">
+                    <span class="stat-number">11</span>
+                    <span class="stat-label">CONSTRUCTORS</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-number">22</span>
+                    <span class="stat-label">DRIVERS</span>
+                </div>
+
+                <div class="stat-item">
+                    <span class="stat-number">24</span>
+                    <span class="stat-label">GRAND PRIX</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="grid-intro section-padding">
+            <div class="container grid-intro-layout">
+                <div>
+                    <p class="eyebrow">01 / THE COMPETITORS</p>
+                    <h2>THE PEOPLE<br>BEHIND THE <span>PERFORMANCE.</span></h2>
+                </div>
+
+                <p>
+                    Formula 1 brings together some of the world's most
+                    skilled drivers, engineers, and racing teams.
+                    Every constructor brings its own identity, technology,
+                    and ambitions to the championship.
+                </p>
+            </div>
+        </section>
+
+        <!-- TEAM DIRECTORY -->
+        <section class="team-directory section-padding" id="team-directory">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">02 / THE CONSTRUCTORS</p>
+                        <h2>ELEVEN TEAMS. <span>ONE GRID.</span></h2>
+                    </div>
+                </div>
+
+                <p class="section-intro">
+                    Explore the teams and discover the drivers representing
+                    each constructor in the 2026 season.
+                </p>
+
+                <div class="grid-controls">
+                    <div class="search-control">
+                        <label for="grid-search">SEARCH THE GRID</label>
+                        <input
+                            type="search"
+                            id="grid-search"
+                            placeholder="Search a team or driver..."
+                            autocomplete="off">
+                    </div>
+
+                    <div class="filter-control">
+                        <label for="team-filter">FILTER BY TEAM</label>
+                        <select id="team-filter">
+                            <option value="all">All Teams</option>
+                        </select>
+                    </div>
+                </div>
+
+                <p class="results-count" id="results-count"
+                    aria-live="polite">
+                    Loading the grid...
+                </p>
+
+                <div class="team-grid" id="team-grid">
+                    <!-- Team and driver cards generated by grid.js -->
+                </div>
+
+                <p class="no-results" id="no-results" hidden>
+                    No matching teams or drivers found. Try another search.
+                </p>
+            </div>
+        </section>
+
+        <!-- GRID CLOSING SECTION -->
+        <section class="grid-closing">
+            <div class="container">
+                <p class="eyebrow">EVERY DRIVER HAS A NUMBER.</p>
+                <h2>EVERY NUMBER<br><span>HAS A STORY.</span></h2>
+                <p>
+                    From the first lap to the final flag, the grid is
+                    where every Formula 1 story begins.
+                </p>
+                <a href="the-race.html" class="button button-primary">
+                    DISCOVER THE RACE
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a class="site-logo" href="index.html">
+                    POLE POSITION<span>.</span>
+                    <small>2026 SEASON</small>
+                </a>
+                <p>BEYOND THE GRID. INTO THE RACE.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">HOME</a>
+                <a href="the-grid.html">THE GRID</a>
+                <a href="the-race.html">THE RACE</a>
+                <a href="references.html">REFERENCES</a>
+            </div>
+        </div>
+
+        <div class="container copyright">
+            <p>&copy; 2026 POLE POSITION. Created by Elena Well Diaz.</p>
+            <p>FORMULA 1 SEASON GUIDE</p>
+        </div>
+    </footer>
+</body>
+</html>
