@@ -145,10 +145,10 @@ const teams = [
         accent: "#D40000",
         drivers: [
             {
-                name: "Rafael Câmara",
+                name: "Esteban Ocon",
                 number: 51,
-                nationality: "Brazil",
-                image: "driver-rafael-camara.webp"
+                nationality: "France",
+                image: "driver-esteban-ocon.webp"
             },
             {
                 name: "Oliver Bearman",
