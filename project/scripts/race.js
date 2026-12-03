@@ -233,7 +233,7 @@ function displayCircuits(circuitList) {
                 </span>
 
                 <img
-                    src="images/${circuit.map}""
+                    src="images/${circuit.map}"
                     alt="Track layout of ${circuit.circuit}"
                     loading="lazy"
                     decoding="async">
